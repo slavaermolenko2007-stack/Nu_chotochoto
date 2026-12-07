@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.venv",
+    "\\app",
+    "\\app\\__pycache__",
+    "\\env",
+    "\\static"
+  ],
+  "PreviewInSolutionExplorer": false
+}
